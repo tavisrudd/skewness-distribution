@@ -1,5 +1,5 @@
 {
-  "content_sha256": "991a8e9d79f2551514244d2f0a2295918744fec85233cf56d53d41d712c11e56",
+  "content_sha256": "d8783fb926768d4b800b62412b0fa8143bee8b6160362902289b6a78d56d1374",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -13,13 +13,13 @@
       "source_blob": null
     },
     {
-      "bytes": 1850,
+      "bytes": 1992,
       "mode": "100644",
       "path": ".zenodo.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "42f4110a04df616a79e56f93ce017162db60199a028d152deb107163356a9194",
-      "source_blob": "99ff48971fe8414a83fc888e0480e48faf774e45"
+      "sha256": "68cdabca286fb5d9ded369314b4b91e888d0d2cd95c43b5b609fcf4b181a2571",
+      "source_blob": "5573227034eeb3553098d985593e00b46f9f9474"
     },
     {
       "bytes": 470,
@@ -44,26 +44,26 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "a1b554d5f6514e37d43e8f1cb8b950f7a90f1067850a8b362da80c755f8a41b3",
+      "sha256": "407409b78aab6b1fe49796e4d2e14865c1dfae0c3fa73abd5d4f12afc6aa8c7b",
       "source_blob": null
     },
     {
-      "bytes": 3961,
+      "bytes": 4313,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "551139defa728bc020316b5e192291a36f8d097551f3cb1f3ee879447df1254f",
-      "source_blob": "191e8f58276fb06790784890cd5a6adddef5994c"
+      "sha256": "ed953e1132b0e676e21e1676989cff56b0087411538a4b8d68d85948d496760b",
+      "source_blob": "c40996bce158646923b39edaf53834cabc934c8b"
     },
     {
-      "bytes": 9376,
+      "bytes": 11054,
       "mode": "100644",
       "path": "congruences.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "dfe7bb487b3cfa595f5301a2e9f8383903e48196fc254d408c4559e946246154",
-      "source_blob": "d2b83d3cf4ffdbe484dbd572ffdff5bef54bc406"
+      "sha256": "d7ba141b8330f53a1c7680b8a11791836913ab5287c73c5e05fe9020eb9c6994",
+      "source_blob": "9983ee340bc02e46c03377b294ce655e68487000"
     },
     {
       "bytes": 7371,
@@ -129,22 +129,22 @@
       "source_blob": "210326060bf84ddd403ece3530e2475404876eb8"
     },
     {
-      "bytes": 494522,
+      "bytes": 513587,
       "mode": "100644",
       "path": "main.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "80244cbe3450696ed846a1d287778e83258a065f98c42a3103ac0aadbbb1c738",
-      "source_blob": "53558e2a5dd4bd00b7d02604bc6b19d27f76faad"
+      "sha256": "c3f06d5f04abb1eed977039214babad0ddcd5ef2239744e82f37c96e912448a0",
+      "source_blob": "9165cef698c4a91cb3407e8f13f84a1bce924e0b"
     },
     {
-      "bytes": 15211,
+      "bytes": 15991,
       "mode": "100644",
       "path": "main.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "f004c5292c9c3e80a2461d4f9d7c5ae0fa79aa60ad0513e73aa8f65d1142c64b",
-      "source_blob": "a2fc4df1d149adf7bab49ee06f07b030cf81e54b"
+      "sha256": "bde18f59602bdeffba99bfab8565ffc78a6f331d06d27305c8d5c3522eb2a76f",
+      "source_blob": "b14c4f662a380fb1b2d57f1f487f37f515b5878a"
     },
     {
       "bytes": 7651,
@@ -172,6 +172,15 @@
       "role": "manuscript-source",
       "sha256": "9636780391272ff1726da2d57d51dc7925563b6d730314862158302304ef6eff",
       "source_blob": "3be619d525edeed98941d1989884a67f9cfa370c"
+    },
+    {
+      "bytes": 8725,
+      "mode": "100644",
+      "path": "seven.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "bee4eb9cab592cd21c49beb687c11b049607b132c1cdbbf09be58b463f827513",
+      "source_blob": "90790da9fe28dd7abb2b593cd8b051240c7796f4"
     },
     {
       "bytes": 9178,
