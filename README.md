@@ -6,11 +6,11 @@ Tavis Rudd · Working notes · December 2026
 
 [Manuscript (PDF)](main.pdf) · [Visual companion (PDF)](visual_proof/distribution_visual_proof.pdf) · [TeX source](main.tex) · [Build instructions](verification/README.md)
 
-We prove that a system of n − 2 differential equations reconstructs the density of signed sample skewness from its upper endpoint for n ≥ 3 independent observations from a common normal distribution. How many derivatives does the density alone require? On every interval between critical values we determine the least order of a linear differential equation and of a polynomial differential equation. Allowing nonlinear terms saves exactly one derivative for odd n and none for even n. The proof follows the density around the critical values and computes how its continuations transform. We also obtain sharp bounds for recurrences of the even moments. For six observations the density has order three, its derivative has order two and one real hypergeometric integral gives the density. We evaluate a second period in terms of the density at zero. For this sample size the integral monodromy group is thin. Its image modulo N has index gcd(N, 10)² in the reduction of the integral isometries fixing the radical pointwise. The two exceptional primes come from an index-two inclusion of K3 periods and divisibility by five in the K3 intersection pairing. For seven observations we give a presentation of the monodromy group and prove thinness in signature (1, 4) by reduction across twelve walls. In its determinant-one subgroup, matrix residues and finite quotients of odd order each separate elements. Every attainable residue occurs with every value in every such quotient.
+How can we recover the exact density of signed sample skewness from its behaviour at one end of its range? For n ≥ 3 independent observations from a common normal distribution, we give a system of n − 2 differential equations that carries the density across every critical value. On each interval between critical values we determine the least order of a scalar differential equation for the density. Allowing polynomial nonlinearities saves one derivative for odd n and none for even n. We also obtain sharp bounds for recurrences of the even moments. Continuing solutions around the critical values gives a group of transformations called monodromy. For six observations one real hypergeometric integral gives the density. Periods of a K3 surface explain the two exceptional primes in the matrix reductions of the monodromy group. For seven observations the group has infinite index in the integral orthogonal group, yet an integral isometry can be matched by monodromy at every modulus exactly when it can be matched modulo 30. The resulting congruence closure has index 480. Finite quotients of odd order separate the elements of determinant-one monodromy but miss an involution in its integral congruence closure.
 
 ## Visual companion
 
-Why does a formula for the density need a correction when it crosses a critical value? The first four plates follow the probability on a sphere and show exactly which part of an integral must be removed. The last two plates follow a solution around a full loop and ask what its derivatives and its matrix entries can tell us. The [visual guide](visual_proof/distribution_visual_proof.pdf) collects all seven pages. The [manuscript](main.pdf) gives the proofs.
+Why does a formula for the density need a correction when it crosses a critical value? The first four plates follow the probability on a sphere and show exactly which part of an integral must be removed. Plates 5 and 6 follow a solution around a loop. The last two plates explain why the matrices at three and five must agree on a permutation and how one modulus tests all the others. The [visual guide](visual_proof/distribution_visual_proof.pdf) collects all nine pages. The [manuscript](main.pdf) gives the proofs.
 
 ![Cover. Five critical values for six observations, with repeated entries shown at the two roots of a quadratic.](visual_proof/pages/page-1.png)
 
@@ -25,6 +25,10 @@ Why does a formula for the density need a correction when it crosses a critical 
 ![Plate 5. A loop can change the solution. Projecting a quadratic surface explains the one-derivative saving for odd sample sizes.](visual_proof/pages/page-6.png)
 
 ![Plate 6. Every attainable matrix residue can occur with every value of an odd-order quotient. A path around a cut explains how a sequence of covers separates elements.](visual_proof/pages/page-7.png)
+
+![Plate 7. A loop permutes three letters in the same way at three and five. Only three of nine pairs with matching signs agree.](visual_proof/pages/page-8.png)
+
+![Plate 8. The square classes at three and five determine the sign at seven. The three factors of the index multiply to 480.](visual_proof/pages/page-9.png)
 
 ## Reading guide
 
@@ -43,6 +47,8 @@ Section 12 determines every congruence image. A single cyclic quotient of order 
 Section 13 treats seven observations. It uses the vanishing cycles in Section 5 and the density of the monodromy group in Section 7. The twelve walls give an explicit reduction procedure and a group presentation.
 
 Sections 14–15 use this presentation and the Gram matrix. Section 14 constructs a tower of surface groups with trivial intersection and identical matrix images at every modulus. Section 15 determines the images at powers of two and the largest nilpotent congruence quotient of the determinant-one subgroup.
+
+Sections 16–17 describe every matrix image at seven observations. To see why checking the primes separately misses a condition, compare the two permutations in Theorem 16.1. Corollary 16.2 shows that three and five suffice for every solvable congruence quotient. Theorem 17.3 gives the index at an arbitrary modulus. Corollary 17.4 exhibits a difference that no matrix reduction can detect.
 
 ## Verification
 
